@@ -1,3 +1,5 @@
+# Execution of the scenario
+
 To run the scenario, the two programmes Microsoft Excel and Plant@Hand3D are required.
 In addition, a .csv file is needed that contains the activity data of the visualisation from Plant@Hand.
 This file can be found in the project under the name "activityDataCSVRGB.csv".
