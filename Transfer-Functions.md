@@ -9,7 +9,7 @@ a file called *"parameters.json*", which is generated/overwritten each time a se
 In order for this file to be generated at all, the PlantAtHand code must be extended - more precisely, the lower two methods of the class
 **ToolModule.cs** must look like this:
 <!--suppress CheckImageSize -->
-<img src="pahAnpassung.PNG" alt="Image of the extended ToolModule Class" width="450"> 
+<img src="pahAnpassung.PNG" alt="Image of the extended ToolModule Class" width="450">
 
 
 If PlantAtHand cannot be adapted in this way, a *"parameters.json* file can be found in the **resources/files** folder of this project.
