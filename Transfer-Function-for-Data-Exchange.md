@@ -1,3 +1,5 @@
+**_The following functions were developed as part of a master's thesis and have been revised in new versions of the software._**
+
 # Execution of the scenario
 
 To run the scenario, the two programmes Microsoft Excel and Plant@Hand3D are required.
