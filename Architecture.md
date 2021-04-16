@@ -1,15 +1,19 @@
 # The Editor
 The Editor consists of three storage areas:
 
-1. Toolpool - allows executable programmes to be imported via drag and drop. However, simple files can also be used for testing.
-2. Graphpool - is used as a creation interface for analytical process graphs.
-3. Datapool - allows data sources to be imported by drag and drop.
+1. The **Toolpool** holds all visual analytics tools that are imported to.
+2. The **Graphpool** - is used as a creation interface for analytical process graphs.
+3. The **Datapool** - allows data sources to be imported by drag and drop.
 
 TODO Add Image
 
 ## Basic Interaction
 
 To provide a natural user experience, Anyproc is largely based on drag and drop interaction. For example, visual analytics tools and data sources can be simply dragged into the corresponding containers to use them for the further design process. To create analytical processes, content from the toolpool or datapool can be dragged and dropped into the graphpool. This creates a new GlobalGraph. A GlobalGraph consists of several timeslots, each of which can contain several elements. These elements can be either individual tools or data sources. The available timeslots can be used to define individual processing steps in the analytical process. Created graphs can be saved and loaded via the top menu. The ExecutorView can also be started there.
+
+## Top Menu
+
+## Rightclick Options
 
 # The Executor
 The Executor is called up via the top menu. This opens a new window for processing the created graph. The user can work through the graph step by step by using the buttons at the bottom.
