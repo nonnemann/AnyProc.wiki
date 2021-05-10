@@ -1,9 +1,9 @@
 # General Information
 
-The integration of the ReVize-Server for the data exchange channel should be done automatically by default. However, in case that the server doesn't start up on your machine, please walk through the following steps. The code for a websocket server, which can be used to distribute [Vega-lite](https:vega.github.io/vega-lite) specifications in realtime across multiple, parallel [revize](https://www.npmjs.com/package/revize)-enabled visualization clients can be found unter [ src/revize_server](https://github.com/nonnemann/AnyProc/tree/main/src/revize_server). Clients that wish to connect to this server need to implement the websocket interface of [revize](https://www.npmjs.com/package/revize) version 1.0.1 or higher.
+The integration of the ReVize-Server for the data exchange channel should be done automatically by default. However, in case that the server doesn't start up on your machine, please walk through the following steps. The code for a websocket server, which can be used to distribute [Vega-lite](https:vega.github.io/vega-lite) specifications in realtime across multiple, parallel [revize](https://www.npmjs.com/package/revize)-enabled visualization clients can be found unter [ src/revize_server](https://github.com/nonnemann/AnyProc/tree/main/src/revize_server). Clients that wish to connect to this server need to implement the websocket interface of [ReVize](https://www.npmjs.com/package/revize) version 1.0.1 or higher.
 
 ## Prerequisites
-Revize Server uses ```Python 3.8.5```. We recommend setting up an (optional) [virtual environment](https://packaging.python.org/guides/installing-using-pip-and-virtual-environments/) for the packages.
+ReVize Server uses ```Python 3.8.5```. We recommend setting up an (optional) [virtual environment](https://packaging.python.org/guides/installing-using-pip-and-virtual-environments/) for the packages.
 It mainly builds on the [socket.io](https://flask-socketio.readthedocs.io/en/latest/) package to create a server for synchronizing vega-lite specifications over websockets and the [flask](https://flask.palletsprojects.com/en/1.1.x/) package for serving the test and debugging environment.
 
 ## Installation
@@ -20,7 +20,7 @@ With all dependencies installed, the server can be launched by running the follo
 python server.py
 ```
 
-This will launch a websocket server on ```localhost:5000``` for revize clients to connect to. The default namespace for serving vega-lite specs is ```"/test"```.
+This will launch a websocket server on ```localhost:5000``` for ReVize clients to connect to. The default namespace for serving vega-lite specs is ```"/test"```.
 The testing environment can be reached through the browser on [http://localhost:5000](localhost:5000/).
 
 
