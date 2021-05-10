@@ -1,12 +1,6 @@
 # General Information
 
-The integration of the ReVize-Server for the data exchange channel should be done automatically by default. However, in case that the server doesn't start up on your machine, please walk through the following steps.
-
-# Revize Server
-This directory contains the code for a websocket server, which can be used to distribute [Vega-lite](https:vega.github.io/vega-lite) specifications in realtime across multiple, parallel [revize](https://www.npmjs.com/package/revize)-enabled visualization clients.
-
-Clients that wish to connect to this server need to implement the websocket interface of [revize](https://www.npmjs.com/package/revize) version 1.0.1 or higher.
-
+The integration of the ReVize-Server for the data exchange channel should be done automatically by default. However, in case that the server doesn't start up on your machine, please walk through the following steps. The code for a websocket server, which can be used to distribute [Vega-lite](https:vega.github.io/vega-lite) specifications in realtime across multiple, parallel [revize](https://www.npmjs.com/package/revize)-enabled visualization clients can be found unter [ src/revize_server](https://github.com/nonnemann/AnyProc/tree/main/src/revize_server). Clients that wish to connect to this server need to implement the websocket interface of [revize](https://www.npmjs.com/package/revize) version 1.0.1 or higher.
 
 ## Prerequisites
 Revize Server uses ```Python 3.8.5```. We recommend setting up an (optional) [virtual environment](https://packaging.python.org/guides/installing-using-pip-and-virtual-environments/) for the packages.
